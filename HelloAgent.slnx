@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/FunctionCalling/">
+    <Project Path="FunctionCall/FunctionCall.csproj" Id="d67c012c-788d-4d6d-829a-81026d56da94" />
+  </Folder>
+  <Folder Name="/Minimal Agent/">
+    <Project Path="HelloAgent.AppHost/HelloAgent.AppHost.csproj" Id="f3d32300-c89d-4dbb-9734-9d823bc50fd2" />
+    <Project Path="HelloAgent.ServiceDefaults/HelloAgent.ServiceDefaults.csproj" />
+    <Project Path="MinimalAgent/MinimalAgent.csproj" />
+  </Folder>
+  <Project Path="BasicAgentApp/BasicAgentApp.csproj" />
+  <Project Path="HelloAgent/HelloAgent.csproj" />
+  <Project Path="MultiTurn/MultiTurn.csproj" />
+  <Project Path="Streaming/Streaming.csproj" />
+  <Project Path="StructuredOutput/StructuredOutput.csproj" Id="2a9668d6-9202-46d7-967c-0b6008c16435" />
+</Solution>

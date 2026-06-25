@@ -1,0 +1,6 @@
+@MinimalAgent_HostAddress = http://localhost:5015
+
+GET {{MinimalAgent_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

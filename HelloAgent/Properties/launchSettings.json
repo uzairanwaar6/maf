@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "HelloAgent": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

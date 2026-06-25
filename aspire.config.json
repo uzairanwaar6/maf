@@ -1,0 +1,5 @@
+{
+  "appHost": {
+    "path": "HelloAgent.AppHost/HelloAgent.AppHost.csproj"
+  }
+}
