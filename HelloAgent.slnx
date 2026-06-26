@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/FunctionCalling/">
     <Project Path="FunctionCall/FunctionCall.csproj" Id="d67c012c-788d-4d6d-829a-81026d56da94" />
+    <Project Path="HITL/HITL.csproj" Id="45f01d61-707b-4dce-bc48-3b8f55557993" />
   </Folder>
   <Folder Name="/Minimal Agent/">
     <Project Path="HelloAgent.AppHost/HelloAgent.AppHost.csproj" Id="f3d32300-c89d-4dbb-9734-9d823bc50fd2" />

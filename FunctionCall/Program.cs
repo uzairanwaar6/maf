@@ -14,6 +14,7 @@ namespace FunctionCall
             IConfigurationRoot configuration = new ConfigurationBuilder()
                  .AddUserSecrets<Program>()
                  .Build();
+
             string url = configuration["AZURE_OPENAI_ENDPOINT"];
             string model = configuration["DEPLOYMENT_NAME"];
             string key = configuration["AZURE_OPENAI_KEY"];
