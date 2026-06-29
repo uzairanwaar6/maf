@@ -6,7 +6,6 @@ using Microsoft.Extensions.AI;
 using Microsoft.Extensions.AI;
 using OpenAI.Chat;
 using System.ClientModel;
-using static Google.Protobuf.Collections.MapField<TKey, TValue>;
 namespace MinimalAgent;
 
 public class Program
