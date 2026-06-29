@@ -8,6 +8,7 @@
     <Project Path="HelloAgent.ServiceDefaults/HelloAgent.ServiceDefaults.csproj" />
     <Project Path="MinimalAgent/MinimalAgent.csproj" />
   </Folder>
+  <Folder Name="/Workflow/" />
   <Project Path="BasicAgentApp/BasicAgentApp.csproj" />
   <Project Path="HelloAgent/HelloAgent.csproj" />
   <Project Path="MultiTurn/MultiTurn.csproj" />
