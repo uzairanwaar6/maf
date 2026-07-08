@@ -2,13 +2,16 @@
   <Folder Name="/FunctionCalling/">
     <Project Path="FunctionCall/FunctionCall.csproj" Id="d67c012c-788d-4d6d-829a-81026d56da94" />
     <Project Path="HITL/HITL.csproj" Id="45f01d61-707b-4dce-bc48-3b8f55557993" />
+    <Project Path="NativeToolCalling/NativeToolCalling.csproj" Id="908a6093-61ad-402f-a46f-978edc722acb" />
   </Folder>
   <Folder Name="/Minimal Agent/">
     <Project Path="HelloAgent.AppHost/HelloAgent.AppHost.csproj" Id="f3d32300-c89d-4dbb-9734-9d823bc50fd2" />
     <Project Path="HelloAgent.ServiceDefaults/HelloAgent.ServiceDefaults.csproj" />
     <Project Path="MinimalAgent/MinimalAgent.csproj" />
   </Folder>
+  <Project Path="AgenticPatterns/AgenticPatterns.csproj" Id="a4b46f58-3d0f-449d-b57b-f9eff7cabadc" />
   <Project Path="BasicAgentApp/BasicAgentApp.csproj" />
+  <Project Path="CustomContextProvider/CustomContextProvider.csproj" Id="d2a258b8-a2ec-4e7e-a86c-04c25eb857f2" />
   <Project Path="HelloAgent/HelloAgent.csproj" />
   <Project Path="MultiTurn/MultiTurn.csproj" />
   <Project Path="Streaming/Streaming.csproj" />
